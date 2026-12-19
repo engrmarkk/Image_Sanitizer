@@ -220,4 +220,4 @@ __marimo__/
 uploads/
 sanitized/
 node_modules
-config.bat
+.vscode
